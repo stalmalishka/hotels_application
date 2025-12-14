@@ -1,0 +1,26 @@
+databaseChangeLog:
+  - changeSet:
+      id: initial
+      author: Alina
+      changes: []
+
+  - changeSet:
+      id: create tables
+      author: Alina
+      changes:
+        - sqlFile:
+            path: db/changelog/changes/db.changeset-001-create-tables.sql
+            endDelimiter: ";"
+            splitStatements: true
+            stripComments: true
+
+  - changeSet:
+      id: insert tables
+      author: Alina
+      changes:
+        - sqlFile:
+            path: db/changelog/changes/db.changeset-002-insert-tables.sql
+            endDelimiter: ";"
+            splitStatements: true
+            stripComments: true
+
